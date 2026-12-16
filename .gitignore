@@ -1,0 +1,8 @@
+.env
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+~$*
+BIT 7th Sem BI & DS Assignment End-to-End ELT Pipeline with Power BI Reporting.docx
+generate_himalmart_data.py
+INSTRUCTOR_GUIDE.md
